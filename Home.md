@@ -14,3 +14,7 @@ The main contributions of this paper are as follows:
 # Sequential image matching using minimum flow problem
 - Minimum flow problem is formed according to the derived similarity matrix. 
 - Sequence of best-matching images are obtained by solving the minimum flow problem.
+
+# Evaluation
+- ROC curve
+- Minimum flow diagram
