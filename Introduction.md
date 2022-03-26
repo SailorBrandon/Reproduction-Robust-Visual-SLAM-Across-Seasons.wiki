@@ -1,13 +1,15 @@
-# Introduction
 This blog introduces the reproduction of the paper Robust Visual SLAM Across Seasons.
 
+# Background
 Place matching is important for SLAM loop closure, while place matching is done by sequential image matching. The images are taken in different seasons. This makes the matching task challenging. 
 
+# Main contribution
 The main contributions of this paper are as follows:
 1. A novel image feature descriptor based on NN is built.
 2. Sequential image matching is achieved using by forming a minimum flow problem.
 
-# Image feature descriptor 
+
+
 - Middle layer output of GoogLenet is used as a descriptor.
 - Similarity matrix is built by comparing the query set and data set.
 
