@@ -1,17 +1,20 @@
 This blog introduces the reproduction of the paper Robust Visual SLAM Across Seasons.
 
-# Background
-Place matching is important for SLAM loop closure, while place matching is done by sequential image matching. The images are taken in different seasons. This makes the matching task challenging. 
+# Introduction
 
-# Main contribution
-The main contributions of this paper are as follows:
-1. A novel image feature descriptor based on NN is built.
+From wikipedia, Simultaneous localization and mapping (SLAM) is defined as a problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it. If this process mainly depends on vision data, it is called Visual SLAM or Vision-based SLAM.
+
+Normally, Visual Odometry (VO) is used for recovering the map and camera path. Then, when loop-closure is detected, i.e. when a previously mapped region is recognized, the algorithm will optimize the constructed map. Then drifts could be reduced and more consistent map could be derived. As a result, identifying the same place is important for SLAM loop closure. Going deeper, this identification is done by sequential image matching. 
+
+In this paper, the authors focus on matching images taken accross seasons. Over long periods of time, the environment can experience considerable variations, making the matching task challenging. This leads to the main contributions of this paper:
+1. A novel image feature descriptor based on deep CNN is built.
 2. Sequential image matching is achieved using by forming a minimum flow problem.
 
 
 # Image-feature-descriptor
 - Middle layer output of GoogLenet is used as a descriptor.
 - Similarity matrix is built by comparing the query set and data set.
+- As a comparison, HOG feature descriptor was also implemented.
 
 # Sequential image matching using minimum flow problem
 - Minimum flow problem is formed according to the derived similarity matrix. 
@@ -28,3 +31,6 @@ The final match could thus be given as the answer to the minimum cost flow probl
 # Evaluation
 - ROC curve
 - Minimum flow diagram
+
+# Reference
+[1] Robust Visual SLAM Across Seasons
