@@ -11,12 +11,30 @@ In this paper, the authors focus on matching images taken accross seasons. Over 
 2. Sequential image matching is achieved using by forming a minimum flow problem.
 
 
-# Image-feature-descriptor
-- Middle layer output of GoogLenet is used as a descriptor.
-- Similarity matrix is built by comparing the query set and data set.
+# Image matching
+
+## Feature descriptor
+
+### Deep convolutional neural networks (DCNNs)
+DCNNs are gradually gaining popularity. They learn from labeled training samples, then give predictions for classification and regression tasks. The word "deep" normally refers to many layered neural network architectures. Taken the output from middle layers, DCNNs are able to extract features from various modal data, such as image, text, etc. 
+
+In this work, GoogLeNet, the 2014 ImageNet Challenger winner is used. It is a 27 layered DCNNs, consisting 9 repeated inception blocks. Its detailed information is shown in the table below.
+
+![Generated graph]()
+
+GoogLeNet combines different sized kernels by introducing the Inception blocks, which contains four parallel paths, as depicted in the figure below. In this block, 1 by 1, 3 by 3 and 5 by 5 kernels are used to extract different spatial sized information. The 1 by 1 Conv layers are also used for reducing the number of features. Then, the output of each paths are concatenated as the module's output. The hyperparameters to be tuned are the number of output channels per layer. Our reproduction takes advantage of the GoogLenet trained on Places205 dataset, as we need to match images of places accross seasons. In particular, we took out the output of the first Inception block as the image features, following the manner in the original paper.
+
+![Generated graph]()
+
+
+
+### Histogram of oriented gradients (HOGs)
 - As a comparison, HOG feature descriptor was also implemented.
 
-# Sequential image matching using minimum flow problem
+## Similarity comparison
+Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities.
+
+# Sequential matching
 - Minimum flow problem is formed according to the derived similarity matrix. 
 - Sequence of best-matching images are obtained by solving the minimum flow problem.
 
