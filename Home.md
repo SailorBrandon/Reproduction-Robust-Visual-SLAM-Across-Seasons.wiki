@@ -41,7 +41,8 @@ We choose to compute the descriptor on a cell grid of 32x32 pixels over the full
 
 ## Similarity comparison
 Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities.
-![10 by 10 Similarity matrix](sim_mat_example](https://user-images.githubusercontent.com/92763592/160413785-dbcddd37-6999-4544-bc80-976935e303b4.png)
+![sim_mat_example](https://user-images.githubusercontent.com/92763592/160414491-deb94918-6d52-4cec-af16-8d8fe90b0469.png)
+
 # Sequential matching
 - Minimum flow problem is formed according to the derived similarity matrix. 
 - Sequence of best-matching images are obtained by solving the minimum flow problem.
