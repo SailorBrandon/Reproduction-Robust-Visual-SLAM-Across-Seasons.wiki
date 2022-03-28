@@ -24,7 +24,7 @@ In this work, GoogLeNet, the 2014 ImageNet Challenger winner is used. It is a 27
 
 GoogLeNet combines different sized kernels by introducing the Inception blocks, which contains four parallel paths, as depicted in the figure below. In this block, 1 by 1, 3 by 3 and 5 by 5 kernels are used to extract different spatial sized information. The 1 by 1 Conv layers are also used for reducing the number of features. Then, the output of each paths are concatenated as the module's output. The hyperparameters to be tuned are the number of output channels per layer. Our reproduction takes advantage of the GoogLenet trained on Places205 dataset, as we need to match images of places accross seasons. In particular, we took out the output of the first Inception block as the image features, following the manner in the original paper.
 
-![Generated graph]()
+![Generated graph](images_wiki/inception.svg)
 
 
 
