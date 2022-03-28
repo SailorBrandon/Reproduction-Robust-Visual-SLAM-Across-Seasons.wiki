@@ -29,7 +29,7 @@ GoogLeNet combines different sized kernels by introducing the Inception blocks, 
 
 
 ### Histogram of oriented gradients (HOGs)
-- As a comparison, HOG feature descriptor was also implemented.
+As a comparison, HOG feature descriptor was also implemented.
 The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image[2].
 
 ![hog_example](https://user-images.githubusercontent.com/92763592/160392056-771aaeb2-8136-4b98-bfcd-f985e6091a55.png)
