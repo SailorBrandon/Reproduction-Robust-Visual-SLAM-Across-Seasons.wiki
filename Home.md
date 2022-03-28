@@ -30,7 +30,7 @@ GoogLeNet combines different sized kernels by introducing the Inception blocks, 
 
 ### Histogram of oriented gradients (HOGs)
 As a comparison, HOG feature descriptor was also implemented.
-The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image[2]. Here is a visualization of a 10 by 10 similarity matrix, where brighter color indicates higher similarity between the query and data image.
+The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image[2].
 
 ![hog_example](https://user-images.githubusercontent.com/92763592/160392056-771aaeb2-8136-4b98-bfcd-f985e6091a55.png)
 
@@ -40,7 +40,7 @@ its descriptor is similar when the subject is seen from two similar viewpoints. 
 We choose to compute the descriptor on a cell grid of 32x32 pixels over the full image of size 1024x768.
 
 ## Similarity comparison
-Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities.
+Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities. Here is a visualization of a 10 by 10 similarity matrix, where brighter color indicates higher similarity between the query and data image.
 
 ![sim_mat_example](https://user-images.githubusercontent.com/92763592/160414491-deb94918-6d52-4cec-af16-8d8fe90b0469.png)
 
