@@ -42,6 +42,8 @@ We choose to compute the descriptor on a cell grid of 32x32 pixels over the full
 ## Similarity comparison
 Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities.
 
+$s_{ij}=  \frac{h_{dj} \dot h_{qi}}{h_{dj} \dot h_{qi}}$
+
 # Sequential matching
 - Minimum flow problem is formed according to the derived similarity matrix. 
 - Sequence of best-matching images are obtained by solving the minimum flow problem.
