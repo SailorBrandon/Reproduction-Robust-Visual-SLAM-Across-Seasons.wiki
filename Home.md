@@ -41,6 +41,7 @@ We choose to compute the descriptor on a cell grid of 32x32 pixels over the full
 
 ## Similarity comparison
 Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities.
+
 ![sim_mat_example](https://user-images.githubusercontent.com/92763592/160414491-deb94918-6d52-4cec-af16-8d8fe90b0469.png)
 
 # Sequential matching
