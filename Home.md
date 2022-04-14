@@ -100,4 +100,4 @@ Shaohang Han: Image matching, AlexNet, GoogleNet and corresponding similarity ma
 
 Xianzhong Liu: Image matching, HoG and corresponding similarity matrix reproduction, evaluations and analysis, some visualizations and tests in the code. Also related parts in the blog.
 
-Ranbao Deng: Sequentially matching(minimum flow network) reproduction, some visualizations and tests in the code. Also related parts in the blog.
+Ranbao Deng: Sequentially matching (minimum flow network) reproduction, some visualizations and tests in the code. Also related parts in the blog.
