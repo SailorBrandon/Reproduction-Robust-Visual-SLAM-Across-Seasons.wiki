@@ -40,7 +40,7 @@ AlexNet uses ReLU instead of tanh activation function. This lead to a shorter tr
 As a comparison, HOG feature descriptor was also implemented.
 The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image[2].
 
-![hog_example](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/hog_example.png)
+<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/hog_example.png" width="500" height="300" />
 
 HOG describes a region by accumulating the gradient regardless to its location. As soon as the same subject appears in the same cell, it is likely that
 its descriptor is similar when the subject is seen from two similar viewpoints. Moreover, the usage of HOG enables matching under a range of different viewpoints and image conditions (Dalal and Triggs 2005).
