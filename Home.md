@@ -85,3 +85,5 @@ The matching visualization of the method is shown below. Where the left column i
 [2] Wikipedia contributors. (2021, December 23). Histogram of oriented gradients. In Wikipedia, The Free Encyclopedia. Retrieved 11:17, March 28, 2022, from https://en.wikipedia.org/w/index.php?title=Histogram_of_oriented_gradients&oldid=1061755058
 
 [3] Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems 25 (2012).
+
+[4] Szegedy, Christian, et al. "Going deeper with convolutions." Proceedings of the IEEE conference on computer vision and pattern recognition. 2015.
