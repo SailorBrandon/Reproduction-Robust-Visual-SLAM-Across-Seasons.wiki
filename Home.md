@@ -71,8 +71,10 @@ The final match could thus be given as the answer to the minimum cost flow probl
 - ROC curve
 - Minimum flow diagram
 
+The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. Where the blue dots means that correct match and red means the wrong match. The first row is the global best matching result via similarity matrix, and the second row is the respective similartiy matrix applied with the minimum flow network, giving a more sequentially ranged and better matching.
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
 
+The matching visualization of the method is shown below.
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
 
 # Reference
