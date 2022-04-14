@@ -28,7 +28,10 @@ GoogLeNet combines different sized kernels by introducing the Inception blocks, 
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/inception.svg)
 
 #### AlexNet
+AlexNet is the 2012 ImageNet winner, utilizing GPUs to train the model in parallel. It has five convolutional layers and three fully-connected layers. 
 
+![AlexNet]()
+ 
 
 ### Histogram of oriented gradients (HOGs)
 As a comparison, HOG feature descriptor was also implemented.
