@@ -72,7 +72,7 @@ The final match could thus be given as the answer to the minimum cost flow probl
 - Minimum flow diagram
 
 # Reference
-[1] Robust Visual SLAM Across Seasons
+[1] Naseer, Tayyab, et al. "Robust visual SLAM across seasons." 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2015.
 
 [2] Wikipedia contributors. (2021, December 23). Histogram of oriented gradients. In Wikipedia, The Free Encyclopedia. Retrieved 11:17, March 28, 2022, from https://en.wikipedia.org/w/index.php?title=Histogram_of_oriented_gradients&oldid=1061755058
 
