@@ -16,9 +16,10 @@ In this paper, the authors focus on matching images taken accross seasons. Over 
 ## Feature descriptor
 
 ### Deep convolutional neural networks (DCNNs)
-DCNNs are gradually gaining popularity. They learn from labeled training samples, then give predictions for classification and regression tasks. The word "deep" normally refers to many layered neural network architectures. Taken the output from middle layers, DCNNs are able to extract features from various modal data, such as image, text, etc. 
+DCNNs are gradually gaining popularity. They learn from labeled training samples, then give predictions for classification and regression tasks. The word "deep" normally refers to many layered neural network architectures. Taken the output from middle layers, DCNNs are able to extract features from various modal data, such as image, text, etc. In this work, both GoogLeNet and AlexNet are used.
 
-In this work, GoogLeNet, the 2014 ImageNet Challenger winner is used. It is a 27 layered DCNNs, consisting 9 repeated inception blocks. Its detailed information is shown in the table below.
+#### GoogLeNet
+GoogLeNet, the 2014 ImageNet Challenger winner, is a 27 layered DCNNs, consisting 9 repeated inception blocks. Its detailed information is shown in the table below.
 
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/table_googlenet.png)
 
@@ -26,6 +27,7 @@ GoogLeNet combines different sized kernels by introducing the Inception blocks, 
 
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/inception.svg)
 
+#### AlexNet
 
 
 ### Histogram of oriented gradients (HOGs)
