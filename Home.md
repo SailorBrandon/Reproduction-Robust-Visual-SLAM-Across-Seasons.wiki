@@ -96,8 +96,8 @@ The matching visualization of the method is shown below. Where the left column i
 
 # Contribution
 
-Shaohang Han: 
+Shaohang Han: AlexNet, GoogleNet and corresponding similarity matrix reproduction, some visualizations and tests in the code. Also related parts in the blog.
 
-Xianzhong Liu: 
+Xianzhong Liu: HoG and corresponding similarity matrix reproduction, evaluations and analysis, some visualizations and tests in the code. Also related parts in the blog.
 
 Ranbao Deng: Minimum flow network reproduction, some visualizations and tests in the code. Also related parts in the blog.
