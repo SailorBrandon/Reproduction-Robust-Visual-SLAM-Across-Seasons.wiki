@@ -71,9 +71,9 @@ The final match could thus be given as the answer to the minimum cost flow probl
 - ROC curve
 - Minimum flow diagram
 
-![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/image_matching/results.png)
+![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
 
-![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/image_matching/matches.png)
+![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
 
 # Reference
 [1] Naseer, Tayyab, et al. "Robust visual SLAM across seasons." 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2015.
