@@ -40,7 +40,7 @@ AlexNet uses ReLU instead of tanh activation function. This lead to a shorter tr
 As a comparison, HOG feature descriptor was also implemented.
 The histogram of oriented gradients (HOG) is a feature descriptor used in computer vision and image processing for the purpose of object detection. The technique counts occurrences of gradient orientation in localized portions of an image[2].
 
-![hog_example](https://user-images.githubusercontent.com/92763592/160392056-771aaeb2-8136-4b98-bfcd-f985e6091a55.png)
+![hog_example](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/hog_example.png)
 
 HOG describes a region by accumulating the gradient regardless to its location. As soon as the same subject appears in the same cell, it is likely that
 its descriptor is similar when the subject is seen from two similar viewpoints. Moreover, the usage of HOG enables matching under a range of different viewpoints and image conditions (Dalal and Triggs 2005).
@@ -59,7 +59,7 @@ Similarity between images in database and query sequence is computed. The simila
 After having found a similarity matrix including every query images' similarity with respect to database, a rough matching could be done with the highest similarity.
 However, in this work, a major contribution is to use a flow network to deal with the image matching, which would have more robustness and better results. The network structure is as shown below, where there exists hidden nodes expressing "not matching" and nodes expressing "catching". The edges between them allow different forms of connection, allowing a possible flow for the optimal result.
 
-![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/data_net.png)
+![Graph architecture](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/data_net.png)
 
 The details of this flow networks could also be seen in their previous work (Robust Visual Robot Localization Across Seasons Using Network Flows). We follow the exact same procedures in building the network in Python via a package called networkx. After the Directed Acyclic Graph (DAG) is formed (as can be shown in below, and example where when 10 query images and database images are loaded), we can use the traditional solver for minimum flow problem to find top N matches, we take N as 5 to be consistent with the paper. It is also suggested in the paper that, instead of using the traditional solver like Dijkstra or Bellman-ford, using topological sorting would have less time complexity O(|X| + |E|), where X are the number of nodes and E are the number of edges.
 
@@ -73,11 +73,11 @@ The final match could thus be given as the answer to the minimum cost flow probl
 
 The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. Where the blue dots means that correct match and red means the wrong match. The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
 
-![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
+![Results](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
 
 The matching visualization of the method is shown below. Where the left column is the query image, and the right column is the matched database image. As can be shown, the method proves to have a good result.
 
-![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
+![Matches](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
 
 # Reference
 [1] Naseer, Tayyab, et al. "Robust visual SLAM across seasons." 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2015.
