@@ -86,11 +86,20 @@ The matching visualization of the method is shown below. Where the left column i
 
 - ROC curve
 
+Besides the required reproduction result, we also explore further by trying to reproduce Figure 4 in [1], the ROC curve plot.
+
 For Figure 4 in [1], we did not successfully reproduce the original ROC curve. The main reason is that the threshold is not specified in the original paper. Nevertheless, we speculated two variables as the possible threshold for the ROC curve and tried them. We clarify our motivation and show the results in the following part. 
 
-In some classification tasks, the classifier produces probabilities and we could use a varying threshold on probability to change whether the a result is positive or negative. With such a varying threshold, we could change the number of predicted positive and negative results. Thus a ROC curve can be drawn. However, after applying the minimum cost flow problem, the matching result is obtained directly without any probabilities produced. Therefore, it is hard for us to define a varying threshold. But we do have to speculations.
+In some classification tasks, the classifier produces probabilities and we could use a varying threshold on probability to change whether the a result is positive or negative. With such a varying threshold, we could change the number of predicted positive and negative results. Thus a ROC curve can be drawn. However, after applying the minimum cost flow problem, fixed matching result is obtained directly without any probabilities produced. Therefore, it is hard for us to define a varying threshold. But we do have two speculations.
 
-First, we speculate the difference of location can be regarded as a threshold. From [1],  the retrieved locations within ±3 frames of the query location are considered to be true matches. Hence, if we vary this parameter as a threshold, the number of true predictions and false predictions would change  
+First, we speculate the difference of location in matched images can be regarded as a threshold. From [1],  the retrieved locations within ±3 frames of the query location are considered to be true matches. Hence, if we vary this parameter as a threshold, the number of true predictions and false predictions would change hence a ROC curve can be drawn. Using the difference of query and data location is also supported by another paper [5] dealing with SLAM. But the ROC curve drawn is not ideal. Most points on the curve overlapped because the label difference of most matched image pairs are within 1 frame. In the extreme case, we only have two different points on the curve.
+
+![output1](https://user-images.githubusercontent.com/92763592/163482005-b0327cfa-7f15-453b-88c2-0efedc5de084.png)
+
+The other threshold we use is the matching score calculated by cosine similarity. If the cosine similarity between a pair of matched image is higher than the threshold, then we can regard them as true matches. This variable also changes the number of true predictions and false predictions. But the resulted shape of ROC curve is not the same as in Figure 4 in [1], indicating this method is also somehow problematic.
+
+![output](https://user-images.githubusercontent.com/92763592/163482062-b9810cc4-f930-491d-b951-d22828847fee.png)
+
 
 # Reference
 [1] Naseer, Tayyab, et al. "Robust visual SLAM across seasons." 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2015.
@@ -100,6 +109,8 @@ First, we speculate the difference of location can be regarded as a threshold. F
 [3] Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems 25 (2012).
 
 [4] Szegedy, Christian, et al. "Going deeper with convolutions." Proceedings of the IEEE conference on computer vision and pattern recognition. 2015.
+
+[5] P. Yin, Y. He, L. Xu, Y. Peng, J. Han and W. Xu, "Synchronous Adversarial Feature Learning for LiDAR based Loop Closure Detection," 2018 Annual American Control Conference (ACC), 2018, pp. 234-239, doi: 10.23919/ACC.2018.8431776.
 
 # Contribution
 
