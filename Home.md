@@ -1,4 +1,4 @@
-Authors: Shaohang Han(); Xianzhong Liu(5500559, X.liu-56@student.tudelft.nl); Ranbao Deng(5460069, R.Deng@student.tudelft.nl)
+Authors: Shaohang Han(5448557, x.han-5@student.tudelft.nl); Xianzhong Liu(5500559, X.liu-56@student.tudelft.nl); Ranbao Deng(5460069, R.Deng@student.tudelft.nl)
 
 This blog introduces the reproduction of the paper Robust Visual SLAM Across Seasons.
 
