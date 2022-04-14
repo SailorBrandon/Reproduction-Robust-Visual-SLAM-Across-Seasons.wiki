@@ -1,4 +1,4 @@
-Authors: Shaohang Han(); Xianzhong Liu(); Ranbao Deng(5460069, R.Deng@student.tudelft.nl)
+Authors: Shaohang Han(); Xianzhong Liu(5500559, X.liu-56@student.tudelft.nl); Ranbao Deng(5460069, R.Deng@student.tudelft.nl)
 
 This blog introduces the reproduction of the paper Robust Visual SLAM Across Seasons.
 
@@ -73,7 +73,7 @@ The final match could thus be given as the answer to the minimum cost flow probl
 - ROC curve
 - Minimum flow diagram
 
-The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, where the blue dots means that correct match and red means the "unmatches", giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
+The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, where the blue dots means that query is matched and red means the "unmatches", giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
 
 ![Results](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
 
