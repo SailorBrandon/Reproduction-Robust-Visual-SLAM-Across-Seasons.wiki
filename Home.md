@@ -84,6 +84,14 @@ The matching visualization of the method is shown below. Where the left column i
 
 ![Matches](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
 
+- ROC curve
+
+For Figure 4 in [1], we did not successfully reproduce the original ROC curve. The main reason is that the threshold is not specified in the original paper. Nevertheless, we speculated two variables as the possible threshold for the ROC curve and tried them. We clarify our motivation and show the results in the following part. 
+
+In some classification tasks, the classifier produces probabilities and we could use a varying threshold on probability to change whether the a result is positive or negative. With such a varying threshold, we could change the number of predicted positive and negative results. Thus a ROC curve can be drawn. However, after applying the minimum cost flow problem, the matching result is obtained directly without any probabilities produced. Therefore, it is hard for us to define a varying threshold. But we do have to speculations.
+
+First, we speculate the difference of location can be regarded as a threshold. From [1],  the retrieved locations within ±3 frames of the query location are considered to be true matches. Hence, if we vary this parameter as a threshold, the number of true predictions and false predictions would change  
+
 # Reference
 [1] Naseer, Tayyab, et al. "Robust visual SLAM across seasons." 2015 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). IEEE, 2015.
 
