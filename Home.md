@@ -48,7 +48,7 @@ its descriptor is similar when the subject is seen from two similar viewpoints. 
 We choose to compute the descriptor on a cell grid of 32x32 pixels over the full image of size 1024x768.
 
 ## Similarity comparison
-Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity measured used is cosine similarities. Here is a visualization of a 10 by 10 similarity matrix, where brighter color indicates higher similarity between the query and data image.
+Similarity between images in database and query sequence is computed. The similarity matrix has a size of Q by D. The similarity between two extracted features is measured with <a href="https://pytorch.org/docs/stable/generated/torch.nn.CosineSimilarity.html#cosinesimilarity" target="_blank">cosine similarity</a>. Here is a visualization of a 10 by 10 similarity matrix, where brighter color indicates higher similarity between the query and data image.
 
 ![sim_mat_example](https://user-images.githubusercontent.com/92763592/160414491-deb94918-6d52-4cec-af16-8d8fe90b0469.png)
 
@@ -71,9 +71,11 @@ The final match could thus be given as the answer to the minimum cost flow probl
 - ROC curve
 - Minimum flow diagram
 
-The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. Where the blue dots means that correct match and red means the wrong match. The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
+The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. Where the blue dots means the matched images and red means the unmatched query images (plotted in the image just for visualizing). The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
 
 ![Results](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/results.png)
+
+We intentionally added the first 20 images as images that should be matched and the rest images should be unmatched. For comparison, we added a figure illustrating how a correctly matched sequence looks like. The plot uses the ground truth label as matching result, just for illustration. 
 
 The matching visualization of the method is shown below. Where the left column is the query image, and the right column is the matched database image. As can be shown, the method proves to have a good result.
 
