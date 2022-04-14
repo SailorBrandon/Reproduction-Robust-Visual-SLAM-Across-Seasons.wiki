@@ -21,7 +21,7 @@ DCNNs are gradually gaining popularity. They learn from labeled training samples
 #### GoogLeNet
 GoogLeNet, the 2014 ImageNet Challenger winner, is a 27 layered DCNNs, consisting 9 repeated inception blocks. Its detailed information is shown in the table below.
 
-<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/table_googlenet.png" width="400" height="300" />
+<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/table_googlenet.png" width="500" height="300" />
 
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/table_googlenet.png)
 
