@@ -70,7 +70,7 @@ The details of this flow networks could also be seen in their previous work (Rob
 The final match could thus be given as the answer to the minimum cost flow problem. Evaluation could be done by considering "nearby" images as true positives.
 
 # Results
-- Minimum flow diagram
+## Minimum flow diagram
 
 The results of reproducing Figure 3 in [1], which is the main product of this article is shown below. The first row is the global best matching result via similarity matrix, and the second row is the respective similarity matrix applied with the minimum flow network, where the blue dots means that queries are matched, and red means the "unmatches" (no corresponding data image is found for this query), giving a more sequentially ranged and better matching. The visualization of the matching could be seen in the next paragraph.
 
@@ -84,7 +84,7 @@ The matching visualization of the method is shown below. Where the left column i
 
 ![Matches](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/matches.png)
 
-- ROC curve
+## ROC curve
 
 Besides the required reproduction result, we also explore further by trying to reproduce Figure 4 in [1], the ROC curve plot.
 
