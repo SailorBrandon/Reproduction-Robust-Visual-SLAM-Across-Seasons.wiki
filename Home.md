@@ -16,7 +16,7 @@ In this paper, the authors focus on matching images taken accross seasons. Over 
 ## Feature descriptor
 
 ### Deep convolutional neural networks (DCNNs)
-DCNNs are gradually gaining popularity. They learn from labeled training samples, then give predictions for classification and regression tasks. The word "deep" normally refers to many layered neural network architectures. Taken the output from middle layers, DCNNs are able to extract features from various modal data, such as image, text, etc. In this work, both GoogLeNet and AlexNet are used.
+DCNNs are gradually gaining popularity. They learn from labeled training samples, then give predictions for classification and regression tasks. The word "deep" normally refers to many layered neural network architectures. Taken the output from middle layers, DCNNs are able to extract features from various modal data, such as image, text, etc. In this work, both GoogLeNet and AlexNet are tested. As the GoogLeNet has better performance than AlexNet, we finally use GoogLeNet as our feature extractor. 
 
 #### GoogLeNet
 GoogLeNet, the 2014 ImageNet Challenger winner, is a 27 layered DCNNs, consisting 9 repeated inception blocks. Its detailed information is shown in the table below.
@@ -30,7 +30,9 @@ GoogLeNet combines different sized kernels by introducing the Inception blocks, 
 #### AlexNet
 AlexNet is the 2012 ImageNet winner, utilizing GPUs to train the model in parallel. It has five convolutional layers and three fully-connected layers. The model architecture is shown below.
 
-![AlexNet](images_wiki/alexnet.png)
+![AlexNet](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/alexnet.png)
+
+AlexNet uses ReLU instead of tanh activation function. This lead to a shorter training time and lower error. In our reproduction, the [AlexNet model](https://pypi.org/project/alexnet-pytorch/) pretrained on ImageNet dataset is used. Since the pretrained model provides API for feature extraction, we take advantage of it can take the middle layer output as features.
 
 
 
@@ -73,3 +75,5 @@ The final match could thus be given as the answer to the minimum cost flow probl
 [1] Robust Visual SLAM Across Seasons
 
 [2] Wikipedia contributors. (2021, December 23). Histogram of oriented gradients. In Wikipedia, The Free Encyclopedia. Retrieved 11:17, March 28, 2022, from https://en.wikipedia.org/w/index.php?title=Histogram_of_oriented_gradients&oldid=1061755058
+
+[3] Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems 25 (2012).
