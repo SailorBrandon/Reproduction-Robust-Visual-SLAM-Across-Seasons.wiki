@@ -25,7 +25,7 @@ GoogLeNet, the 2014 ImageNet Challenger winner, is a 27 layered DCNNs, consistin
 
 ![Generated graph](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/table_googlenet.png)
 
-GoogLeNet combines different sized kernels by introducing the Inception blocks, which contains four parallel paths, as depicted in the figure below. In this block, 1 by 1, 3 by 3 and 5 by 5 kernels are used to extract different spatial sized information. The 1 by 1 Conv layers are also used for reducing the number of features. Then, the output of each paths are concatenated as the module's output. The hyperparameters to be tuned are the number of output channels per layer. Our reproduction takes advantage of the GoogLenet trained on Places205 dataset, as we need to match images of places accross seasons. In particular, we took out the output of the first Inception block as the image features, following the manner in the original paper.
+GoogLeNet combines different sized kernels by introducing the Inception blocks, which contains four parallel paths, as depicted in the figure below. In this block, 1 by 1, 3 by 3 and 5 by 5 kernels are used to extract different spatial sized information. The 1 by 1 Conv layers are also used for reducing the number of features. Then, the output of each paths are concatenated as the module's output. The hyperparameters to be tuned are the number of output channels per layer. Our reproduction takes advantage of the GoogLenet trained on Places205 dataset, as we need to match images of places accross seasons. The pretrained model we used can be found [here](https://github.com/ProGamerGov/pytorch-places). In particular, we took out the output of the first Inception block as the image features, following the manner in the original paper. This was done by `register_forward_hook` method provided by PyTorch layer object. This allowed us to take the output of a middle layer.
 
 <img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/inceptor.png" width="500" height="300" />
 
@@ -34,7 +34,7 @@ AlexNet is the 2012 ImageNet winner, utilizing GPUs to train the model in parall
 
 ![AlexNet](https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/alexnet.png)
 
-AlexNet uses ReLU instead of tanh activation function. This lead to a shorter training time and lower error. In our reproduction, the [AlexNet model](https://pypi.org/project/alexnet-pytorch/) pretrained on ImageNet dataset is used. Since the pretrained model provides API for feature extraction, we take advantage of it can take the middle layer output as features.
+AlexNet uses ReLU instead of tanh activation function. This lead to a shorter training time and lower error. In our reproduction, the [AlexNet model](https://pypi.org/project/alexnet-pytorch/) pretrained on ImageNet dataset is used. Since the pretrained model provides API for feature extraction, we applied it to take the input to the fully connected layer as the features.
 
 
 
