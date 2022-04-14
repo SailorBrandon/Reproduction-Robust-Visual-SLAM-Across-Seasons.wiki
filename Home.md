@@ -59,11 +59,11 @@ Similarity between images in database and query sequence is computed. The simila
 After having found a similarity matrix including every query images' similarity with respect to database, a rough matching could be done with the highest similarity.
 However, in this work, a major contribution is to use a flow network to deal with the image matching, which would have more robustness and better results. The network structure is as shown below, where there exists hidden nodes expressing "not matching" and nodes expressing "catching". The edges between them allow different forms of connection, allowing a possible flow for the optimal result.
 
-<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/data_net.png" width=600 length=400>
+<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/data_net.png" width=450 length=300>
 
 The details of this flow networks could also be seen in their previous work (Robust Visual Robot Localization Across Seasons Using Network Flows). We follow the exact same procedures in building the network in Python via a package called networkx. After the Directed Acyclic Graph (DAG) is formed (as can be shown in below, and example where when 10 query images and database images are loaded), we can use the traditional solver for minimum flow problem to find top N matches, we take N as 5 to be consistent with the paper. It is also suggested in the paper that, instead of using the traditional solver like Dijkstra or Bellman-ford, using topological sorting would have less time complexity O(|X| + |E|), where X are the number of nodes and E are the number of edges.
 
-<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/image_matching/graph_visulization.png" width=400 length=400>
+<img src="https://github.com/SailorBrandon/Reproduction-Robust-Visual-SLAM-Across-Seasons/blob/main/images_wiki/graph_visulization.png" width=400 length=400>
 
 The final match could thus be given as the answer to the minimum cost flow problem. Evaluation could be done by considering "nearby" images as true positives.
 
